@@ -355,7 +355,7 @@ def display_prediction_table(
 
     st.dataframe(
         display_df,
-        use_container_width=True,
+        use_column_width=True,
         hide_index=True,
     )
 
@@ -678,7 +678,7 @@ if uploaded_files:
 
             st.dataframe(
                 summary_df,
-                use_container_width=True,
+                use_column_width=True,
                 hide_index=True,
             )
 
