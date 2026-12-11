@@ -1,0 +1,98 @@
+{
+    "model": "DenseNet121",
+    "task": "single-label multiclass ocular disease classification",
+    "num_classes": 8,
+    "class_names": [
+        "ageDegeneration",
+        "cataract",
+        "diabetes",
+        "glaucoma",
+        "hypertension",
+        "myopia",
+        "normal",
+        "others"
+    ],
+    "class_to_idx": {
+        "ageDegeneration": 0,
+        "cataract": 1,
+        "diabetes": 2,
+        "glaucoma": 3,
+        "hypertension": 4,
+        "myopia": 5,
+        "normal": 6,
+        "others": 7
+    },
+    "best_epoch": 4,
+    "best_validation_loss": 0.973879306110028,
+    "test_loss": 0.9593959732274442,
+    "test_accuracy": 0.6715328467153284,
+    "test_macro_precision": 0.6182151646856138,
+    "test_macro_recall": 0.550591772417236,
+    "test_macro_f1": 0.5685377470592776,
+    "test_weighted_f1": 0.6480734470625041,
+    "test_macro_roc_auc_ovr": 0.8856017919877661,
+    "training_seconds": 57669.20655107498,
+    "classification_report": {
+        "ageDegeneration": {
+            "precision": 0.5526315789473685,
+            "recall": 0.525,
+            "f1-score": 0.5384615384615385,
+            "support": 40.0
+        },
+        "cataract": {
+            "precision": 0.8297872340425532,
+            "recall": 0.8863636363636364,
+            "f1-score": 0.8571428571428571,
+            "support": 44.0
+        },
+        "diabetes": {
+            "precision": 0.7295597484276729,
+            "recall": 0.48132780082987553,
+            "f1-score": 0.58,
+            "support": 241.0
+        },
+        "glaucoma": {
+            "precision": 0.7619047619047619,
+            "recall": 0.37209302325581395,
+            "f1-score": 0.5,
+            "support": 43.0
+        },
+        "hypertension": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 19.0
+        },
+        "myopia": {
+            "precision": 0.8857142857142857,
+            "recall": 0.8857142857142857,
+            "f1-score": 0.8857142857142857,
+            "support": 35.0
+        },
+        "normal": {
+            "precision": 0.6518771331058021,
+            "recall": 0.8863109048723898,
+            "f1-score": 0.7512291052114061,
+            "support": 431.0
+        },
+        "others": {
+            "precision": 0.5342465753424658,
+            "recall": 0.36792452830188677,
+            "f1-score": 0.4357541899441341,
+            "support": 106.0
+        },
+        "accuracy": 0.6715328467153284,
+        "macro avg": {
+            "precision": 0.6182151646856138,
+            "recall": 0.550591772417236,
+            "f1-score": 0.5685377470592776,
+            "support": 959.0
+        },
+        "weighted avg": {
+            "precision": 0.6629727705356028,
+            "recall": 0.6715328467153284,
+            "f1-score": 0.6480734470625041,
+            "support": 959.0
+        }
+    }
+}
