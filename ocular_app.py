@@ -449,7 +449,7 @@ def process_one_image(
         st.image(
             image,
             caption="Original ocular image",
-            use_container_width=True,
+            use_column_width=True,
         )
 
     with image_cols[1]:
@@ -459,7 +459,7 @@ def process_one_image(
                 f"Grad-CAM++: "
                 f"{class_names[explanation_class]}"
             ),
-            use_container_width=True,
+            use_column_width=True,
         )
 
     # --------------------------------------------------------
